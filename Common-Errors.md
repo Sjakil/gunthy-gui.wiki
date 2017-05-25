@@ -17,7 +17,7 @@ This means that one of the server ports you've configured is already in use by a
 
 ### Failed to validate licenses, please check your API keys
 
-Your license could not be validated by the licensing server, please make sure you've entered your API correctly. If you cannot solve the issue and are convinced this is wrong, please contact Sjakil.
+Your license could not be validated by the license server, please make sure you've entered your API key correctly. If you cannot solve the issue and are convinced this is wrong, please contact Sjakil.
 
 ### Could not find configuration file "./ui-config.json" (, it most likely contains invalid JSON)
 
@@ -25,7 +25,7 @@ There was a problem loading the configuration file. It is either missing or cont
 
 ### Couldn't find gunbot executable ("./gunthy-xxxxxx")
 
-The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version.
+The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version. It will detect the current operating system and look for the applicable executable.
 
 ### Couldn't load web server directory ("./ui")
 
