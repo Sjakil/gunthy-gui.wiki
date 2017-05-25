@@ -30,3 +30,7 @@ The GUI requires the Gunbot executables to be presented in your Gunbot directory
 ### Couldn't load web server directory ("./ui")
 
 This means the directory containing the web server files could not be located in your current working directory. Please make sure they are in place. You can always download them again.
+
+### Error getting chart data / trade history / exchange balances (for kraken, poloniex, bittrex)
+
+An error occured retrieving data from an exchange API. Most of the time these cannot be avoided. Keep an eye out for error number "403", this means something went wrong during authentication with the exchange, indicating there might be a problem with your key / secret. 
