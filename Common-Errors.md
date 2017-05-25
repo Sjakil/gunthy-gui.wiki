@@ -1,1 +1,32 @@
-Common errors
+### Failed to connect to PM2 daemon
+
+The GUI requires an instance of PM2 running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed.
+- First, download and install [NodeJS](http://nodejs.org).
+- Second, use NPM to download and install [PM2](http://pm2.keymetrics.io/) globally with following command:
+~~~~
+npm install pm2 -g
+~~~~ 
+- And finally, make sure that you've started a PM2 instance by running following command:
+~~~~
+pm2 ping
+~~~~
+
+### Server port **** already in use
+
+This means that one of the server ports you've configured is already in use by another process. Either stop this other process or change your ports.
+
+### Failed to validate licenses, please check your API keys
+
+Your license could not be validated by the licensing server, please make sure you've entered your API correctly. If you cannot solve the issue and are convinced this is wrong, please contact Sjakil.
+
+### Could not find configuration file "./ui-config.json" (, it most likely contains invalid JSON)
+
+There was a problem loading the configuration file. It is either missing or contains a character that interferes with the JSON structure. You can use [JSONlint](http://www.jsonlint.com) to verify your JSON configuration.
+
+### Couldn't find gunbot executable ("./gunthy-xxxxxx")
+
+The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version.
+
+### Couldn't load web server directory ("./ui")
+
+This means the directory containing the web server files could not be located in your current working directory. Please make sure they are in place. You can always download them again.
