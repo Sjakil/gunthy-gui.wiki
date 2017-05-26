@@ -21,7 +21,7 @@ Your license could not be validated by the license server, please make sure you'
 
 ### Could not find configuration file "./gui-config.json" (, it most likely contains invalid JSON)
 
-There was a problem loading the configuration file. It is either missing or contains a character that interferes with the JSON structure. You can use [JSONlint](http://www.jsonlint.com) to verify your JSON configuration.
+There was a problem loading the configuration file. It is either missing or contains a character that interferes with the JSON structure. You can use [JSONLint](https://jsonlint.com/) to verify your JSON configuration.
 
 ### Couldn't find gunbot executable ("./gunthy-xxxxxx")
 
