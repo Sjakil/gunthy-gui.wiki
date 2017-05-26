@@ -19,7 +19,7 @@ This means that one of the server ports you've configured is already in use by a
 
 Your license could not be validated by the license server, please make sure you've entered your API key correctly. If you cannot solve the issue and are convinced this is wrong, please contact Sjakil.
 
-### Could not find configuration file "./ui-config.json" (, it most likely contains invalid JSON)
+### Could not find configuration file "./gui-config.json" (, it most likely contains invalid JSON)
 
 There was a problem loading the configuration file. It is either missing or contains a character that interferes with the JSON structure. You can use [JSONlint](http://www.jsonlint.com) to verify your JSON configuration.
 
@@ -27,7 +27,7 @@ There was a problem loading the configuration file. It is either missing or cont
 
 The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version. It will detect the current operating system and look for the applicable executable.
 
-### Couldn't load web server directory ("./ui")
+### Couldn't load web server directory ("./gui")
 
 This means the directory containing the web server files could not be located in your current working directory. Please make sure they are in place. You can always download them again.
 
