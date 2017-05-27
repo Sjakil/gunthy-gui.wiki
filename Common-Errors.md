@@ -11,6 +11,27 @@ npm install pm2 -g
 pm2 ping
 ~~~~
 
+### /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
+(Linux only)
+
+Basically, just do the following commands: Firstly, install:
+
+~~~~
+sudo apt-get install libstdc++6
+~~~~
+
+This should already be installed by default, but try it anyway. If it doesn't solve it, just do the following:
+
+~~~~
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test 
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get dist-upgrade
+~~~~
+
+As taken from:
+[https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error](https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error)
+
 ### Server port **** already in use
 
 This means that one of the server ports you've configured is already in use by another process. Either stop this other process or change your ports.
