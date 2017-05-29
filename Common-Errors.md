@@ -34,7 +34,7 @@ As taken from:
 
 ### Server port **** already in use
 
-This means that one of the server ports you've configured is already in use by another process. Either stop this other process or change your ports.
+This means that one of the server ports you've configured is already in use by another process. Either stop this other process or change your ports in the configuration file.
 
 ### Failed to validate licenses, please check your API keys
 
@@ -50,7 +50,7 @@ The GUI requires the Gunbot executables to be presented in your Gunbot directory
 
 ### Couldn't load web server directory ("./gui")
 
-This means the directory containing the web server files could not be located in your current working directory. Please make sure they are in place. You can always download them again.
+This means the directory containing the web server files could not be located in your current working directory. Please make sure it is in place. You can always [download](https://github.com/Sjakil/gunthy-gui/releases) the files again.
 
 ### Error getting chart data / trade history / exchange balances (for kraken, poloniex, bittrex)
 
