@@ -1,10 +1,7 @@
 - Download latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
 - Unzip archive directly into your Gunbot folder
   - The GUI assumes you have working Gunbots set up
-- Configure "gui-config.json"
-  - Configure password and secret (the latter acts as salt)
-  - Configure trial / paid license key
-  - Configure API key & secret for at least one exchange
-- Follow any other instructions given by the GUI
+- Start the GUI executable, and Follow any other instructions
+- If no errors are encountered, the GUI will start a web server
 - Copy the web server IP address given by the GUI
 - Visit the server IP address in your browser
