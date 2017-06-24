@@ -46,7 +46,7 @@ There was a problem loading the configuration file. It is either missing or cont
 
 ### Couldn't find gunbot executable ("./gunthy-xxxxxx")
 
-The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version. It will detect the current operating system and look for the applicable executable.
+The GUI requires the Gunbot executables to be presented in your Gunbot directory. It does not work with the NodeJS (.js) version. You can configure the location of this executable in the GUI configuration.
 
 ### Couldn't load web server directory ("./gui")
 
