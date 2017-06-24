@@ -1,10 +1,10 @@
 - Download latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
 - Unzip archive directly into your Gunbot folder
   - The GUI assumes you have working Gunbots set up
-- Start the GUI executable, and Follow any other instructions
+- Start the GUI executable, and follow any other instructions
 - If no errors are encountered, the GUI will start a web server
-- Copy the web server IP address given by the GUI
-- Visit the server IP address in your browser
+- Copy the web server address given by the GUI
+- Visit the server address in your browser
 - If all goes well, you should see the initial configuration window
 - Complete the configuration and press save, the GUI will shutdown
 - Restart the GUI executable and go to your browser, should work!
