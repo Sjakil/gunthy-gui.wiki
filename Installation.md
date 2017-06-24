@@ -7,4 +7,4 @@
 - Visit the server IP address in your browser
 - If all goes well, you should see the initial configuration window
 - Complete the configuration and press save, the GUI will shutdown
-- Restart the GUI executable and go to your browser, you should be good to go!
+- Restart the GUI executable and go to your browser, should work!
