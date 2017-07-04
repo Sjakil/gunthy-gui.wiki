@@ -34,7 +34,7 @@ As taken from:
 
 ### Server port **** already in use
 
-This means that one of the server ports you've configured is already in use by another process. Either stop this other process or change your ports in the configuration file.
+This means that the server port you've configured is already in use by another process. Either stop this other process or change your port in the configuration file.
 
 ### Failed to validate licenses, please check your API keys
 
