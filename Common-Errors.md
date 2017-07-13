@@ -1,15 +1,8 @@
 ### Failed to connect to PM2 daemon
 
-The GUI requires an instance of PM2 running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed.
-- First, download and install [NodeJS](http://nodejs.org).
-- Second, use NPM to download and install [PM2](http://pm2.keymetrics.io/) globally with following command:
-~~~~
-npm install pm2 -g
-~~~~ 
-- And finally, make sure that you've started a PM2 instance by running following command:
-~~~~
-pm2 ping
-~~~~
+The GUI requires an instance of PM2 running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed. 
+
+Please follow the instructions on this wiki entry: [Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#install-pm2).
 
 ### /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
 #### (Ubuntu only)
