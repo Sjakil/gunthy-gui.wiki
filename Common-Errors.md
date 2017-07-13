@@ -1,20 +1,18 @@
 ### Failed to connect to PM2 daemon
 
-The GUI requires an instance of PM2 running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed. 
+The GUI requires an instance of [PM2](http://pm2.keymetrics.io/) running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed. 
 
-Please follow the instructions on this wiki entry: [Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#install-pm2).
+Please follow the instructions on this wiki entry: "[Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#install-pm2)".
 
-### /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
-#### (Ubuntu only)
+### */libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
+#### == Ubuntu ==
 
-Basically, just do the following commands: Firstly, install:
-
+Basically, just execute the following commands:
 ~~~~
 sudo apt-get install libstdc++6
 ~~~~
 
 This should already be installed by default, but try it anyway. If it doesn't solve it, just do the following:
-
 ~~~~
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test 
 sudo apt-get update
@@ -24,6 +22,31 @@ sudo apt-get dist-upgrade
 
 As taken from:
 [https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error](https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error)
+
+#### == CentOS == 
+
+You can confirm that you are not on version 3.4.20 of GLIBCXX, by using this command:
+```
+strings /usr/lib/gcc/x86_64-amazon-linux/4.8.3/libstdc++.so | grep GLIBCXX
+```
+You should not see version 3.4.20 here. In order to install it on your system, execute the commands below.
+```
+rpm --import https://www.centos.org/keys/RPM-GPG-KEY-CentOS-7
+yum install libmpc-devel mpfr-devel gmp-devel zlib-devel* -y
+curl ftp://ftp.gnu.org/pub/gnu/gcc/gcc-5.4.0/gcc-5.4.0.tar.bz2 -O
+tar -xf gcc-5.4.0.tar.bz2
+cd gcc-5.4.0
+./configure --with-system-zlib --disable-multilib --enable-languages=c,c++
+make -j 4
+make install
+gcc -v
+```
+
+Using the same command as before, you should now be able to see version 3.4.20.
+```
+strings /usr/lib/gcc/x86_64-amazon-linux/4.8.3/libstdc++.so | grep GLIBCXX
+```
+Thanks to [thatcalifire](https://gunthy.org/index.php?topic=336.msg2967#msg2967)!
 
 ### Server port **** already in use
 
