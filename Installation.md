@@ -1,10 +1,33 @@
-- Download latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
-- Unzip archive directly into your Gunbot folder
-  - The GUI assumes you have working Gunbots set up
-- Start the GUI executable, and follow any other instructions
-- If no errors are encountered, the GUI will start a web server
-- Copy the web server address given by the GUI
-- Visit the server address in your browser
-- If all goes well, you should see the initial configuration window
-- Complete the configuration and press save, the GUI will shutdown
-- Restart the GUI executable and go to your browser, should work!
+## Install and configure GUI
+
+- Download the latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
+- Unzip the archive directly into your Gunbot folder
+  - The GUI and Gunbot need to share the same folder in order to work
+- Start the GUI executable, and follow any instructions
+- If no errors were encountered, the GUI should start a web server
+- Copy the web server address given by the GUI and visit it
+   - If possible, the GUI will open a browser window
+- You should now see the SSL configuration screen
+  - If you want to use your own certificate, you can upload them here
+  - Your next best choice is to use self signed certificates
+  - Leaving SSL disabled poses risks, please be careful
+- After saving the SSL configuration, the GUI now needs to be restarted
+- Revisited the page in your browser and refresh
+   - If you've enabled SSL, make sure to switch from HTTP to HTTPS
+- The GUI should now present you with the initial configuration window
+- Complete it and then save it, restart the GUI again
+
+
+## Install PM2
+
+The GUI will not ask for PM2 before completing the initial setup above, but it does require [PM2](http://pm2.keymetrics.io/) and [NodeJS](http://nodejs.org) to operate your bots.
+
+- First, download and install [NodeJS](http://nodejs.org).
+- Second, use NPM to download and install [PM2](http://pm2.keymetrics.io/) globally with following command:
+~~~~
+npm install pm2 -g
+~~~~ 
+- And finally, make sure that you've started a PM2 instance by running following command:
+~~~~
+pm2 ping
+~~~~
