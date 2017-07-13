@@ -8,15 +8,14 @@
 - Copy the web server address given by the GUI and visit it
    - If possible, the GUI will open a browser window
 - You should now see the SSL configuration screen
-  - If you want to use your own certificate, you can upload them here
+  - If you want to use your own certificate, you can upload it here
   - Your next best choice is to use self signed certificates
   - Leaving SSL disabled poses risks, please be careful
 - After saving the SSL configuration, the GUI now needs to be restarted
-- Revisited the page in your browser and refresh
+- Revisit the page in your browser and refresh
    - If you've enabled SSL, make sure to switch from HTTP to HTTPS
-- The GUI should now present you with the initial configuration window
+- The GUI should now present the initial configuration window
 - Complete it and then save it, restart the GUI again
-
 
 ## Install PM2
 
