@@ -20,7 +20,7 @@
 
 ## Install PM2
 
-The GUI will not ask for PM2 before completing the initial setup above, but it does require [PM2](http://pm2.keymetrics.io/) and [NodeJS](http://nodejs.org) to operate your bots.
+The GUI will not ask for PM2 before completing the initial setup above, but it will require [PM2](http://pm2.keymetrics.io/) and [NodeJS](http://nodejs.org) to operate your bots.
 
 - First, download and install [NodeJS](http://nodejs.org).
 - Second, use NPM to download and install [PM2](http://pm2.keymetrics.io/) globally with following command:
