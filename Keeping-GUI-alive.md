@@ -26,7 +26,7 @@ pm2 list
 
 ### PM2 help
 
-For reference, these are the available commands (on version 2.5.1).
+For reference, these are the available commands (on version 2.5.0).
 
 ```
 Options:
