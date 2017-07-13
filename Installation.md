@@ -30,3 +30,7 @@ npm install pm2 -g
 ~~~~
 pm2 ping
 ~~~~
+
+## Keeping GUI alive
+
+If you're looking for a while to keep the GUI running without having to keep an open console or window, use the instructions on the "[Keeping GUI alive](https://github.com/Sjakil/gunthy-gui/wiki/Keeping-GUI-alive)" wiki entry page.
