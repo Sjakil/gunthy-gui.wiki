@@ -2,7 +2,7 @@
 
 The GUI requires an instance of [PM2](http://pm2.keymetrics.io/) running in the background. [PM2](http://pm2.keymetrics.io/) requires [NodeJS](http://nodejs.org). If you get this error, make sure you have both of them installed. 
 
-Please follow the instructions on this wiki entry: "[Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#install-pm2)".
+Please follow the instructions on this wiki entry: "[Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#2-install-pm2-required)".
 
 ### */libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
 #### == Ubuntu ==
