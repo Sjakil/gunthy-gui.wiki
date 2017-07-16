@@ -1,4 +1,4 @@
-## Install and configure GUI
+## 1) Install and configure GUI (required)
 
 - Download the latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
 - Unzip the archive directly into your Gunbot folder
@@ -17,7 +17,7 @@
 - The GUI should now present the initial configuration window
 - Complete it and then save it, restart the GUI again
 
-## Install PM2
+## 2) Install PM2 (required)
 
 The GUI will not ask for PM2 before completing the initial setup above, but it will require [NodeJS](http://nodejs.org) and [PM2](http://pm2.keymetrics.io/) to operate your bots.
 
@@ -31,6 +31,6 @@ npm install pm2 -g
 pm2 ping
 ~~~~
 
-## Keeping GUI alive
+## 3) Keeping GUI alive (Optional)
 
 If you're looking for a way to keep the GUI running without having an open console or aplication window, use the instructions on the "[Keeping GUI alive](https://github.com/Sjakil/gunthy-gui/wiki/Keeping-GUI-alive)" wiki entry page.
