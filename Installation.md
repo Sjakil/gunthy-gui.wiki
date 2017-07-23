@@ -24,7 +24,7 @@ The GUI will not ask for PM2 before completing the initial setup above, but it w
 - First, download and install [NodeJS](http://nodejs.org).
 - Second, use NPM to download and install [PM2](http://pm2.keymetrics.io/) globally with following command:
 ~~~~
-npm install pm2 -g
+npm install pm2@2.5.0 -g
 ~~~~ 
 - And finally, make sure that you've started a PM2 instance by running following command:
 ~~~~
