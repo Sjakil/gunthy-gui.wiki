@@ -28,6 +28,8 @@ This means the directory containing the web server files could not be located in
 
 An error occured retrieving data from an exchange API. Most of the time these cannot be avoided. Keep an eye out for error number "403", this means something went wrong during authentication with the exchange, indicating there might be a problem with your key / secret. 
 
+If you get a lot of 422 errors, please make sure that you are not using the same API key as for the Gunbot. It is usually best practice to use different API keys for each application. This is because they might otherwise interfere with eachother.
+
 ### */libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by ./gunthy-gui-linux-x64)
 #### == Ubuntu ==
 
