@@ -26,6 +26,8 @@ The GUI will not ask for PM2 before completing the initial setup above, but it w
 ~~~~
 npm install pm2@2.5.0 -g
 ~~~~ 
+Please make sure you use version 2.5.0, later versions seem to break support.
+
 - And finally, make sure that you've started a PM2 instance by running following command:
 ~~~~
 pm2 ping
