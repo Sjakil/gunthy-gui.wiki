@@ -2,7 +2,7 @@ I want to highlight a few things when it comes to upgrading the GUI from version
 
 ## Single instance vs. multiples instances
 
-Since the gunbot no longers spawns multiple instances, there is now a circular button available up top which starts/stops the gunbot. The switches per individual pair no longer control an instance of the gunbot as before, but now add/remove the particular pair from/to the gunbot configuration file.
+Since the gunbot no longers spawns multiple instances, there is now a circular button available up top which starts/stops the gunbot. The switches per individual pair no longer control an instance of the gunbot as before, but now add/remove the particular pair to/from the gunbot configuration file.
 
 Please note that the gunbot won't start if you have disabled every pair in the GUI, it needs at least one pair. Also, when the gunbot is running and you disable the only pair that is enabled, the gunbot will shut down.
 
