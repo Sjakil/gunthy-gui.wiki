@@ -1,4 +1,4 @@
-In order to keep your GUI alive without having an open console or application window, you can use [PM2](http://pm2.keymetrics.io/). This is the easiest way to do so, as the GUI already requires [PM2](http://pm2.keymetrics.io/) to run your bots in the background. If you haven't installed it yet, visit the "[Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#2-install-pm2-required)" section for instructions.
+In order to keep your GUI alive without having an open console or application window, you can use [PM2](http://pm2.keymetrics.io/). This is the easiest way to do so, as the GUI already uses [PM2](http://pm2.keymetrics.io/) to run your bots in the background. If you haven't installed it yet, visit the "[Install PM2](https://github.com/Sjakil/gunthy-gui/wiki/Installation#2-install-pm2-required)" section for instructions.
 
 ### Controlling the GUI using PM2
 
