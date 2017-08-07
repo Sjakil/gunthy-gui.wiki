@@ -19,7 +19,7 @@
 
 ## 2) Install PM2 (required / optional)
 
-_As of version 0.96, the GUI no longer requires [PM2](http://pm2.keymetrics.io/) to be installed on your system. You can still do this if you want to of course. If you do, please install [PM2](http://pm2.keymetrics.io/) version 2.5.0 using the commands below._
+_As of version 0.96, the GUI no longer requires [PM2](http://pm2.keymetrics.io/) to be installed on your system. You can still install it if you want to of course. If you do, please install [PM2](http://pm2.keymetrics.io/) version 2.5.0 using the commands below._
 
 The GUI will not ask for PM2 before completing the initial setup above, but it will require [NodeJS](http://nodejs.org) and [PM2](http://pm2.keymetrics.io/) to operate your bots (version 0.95 and below only).
 
