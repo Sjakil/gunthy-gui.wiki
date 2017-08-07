@@ -57,4 +57,5 @@ If you open the GUI for the first time and you get a blank screen, this means so
         "exchanges": {
         ....
 
-After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI. (his issues should be resolved now)
+After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI.
+(this issues should be resolved now)
