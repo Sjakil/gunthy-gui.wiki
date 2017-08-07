@@ -31,7 +31,7 @@ Not all pairs have been tested, please report any bugs that you find.
 
 ## PM2
 
-As of version 0.96, PM2 is no longer required to use the GUI. The GUI can now spawn a PM2 instance on it's own. It uses version 2.5.0 of PM2 internally, any later version breaks support for reading log output of the gunbot. If you want to install PM2 on your system anyway, for example to monitor processes, this is fine. But please make sure you install version 2.5.0 of PM2. Also, to be sure, please reset PM2 one time by using the commands below (**be aware**: this will stop any bots managed by PM2).
+As of version 0.96, PM2 is no longer required to be installed on your system in order to use the GUI. The GUI can now spawn a PM2 instance on it's own. It uses version 2.5.0 of PM2 internally, any later version breaks support for reading log output of the gunbot. If you want to install PM2 on your system anyway, for example to monitor processes, this is fine. But please make sure you install version 2.5.0 of PM2. Also, to be sure, please reset PM2 one time by using the commands below (**be aware**: this will stop any bots managed by PM2).
 
     pm2 kill
     pm2 ping
