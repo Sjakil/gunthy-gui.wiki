@@ -29,13 +29,32 @@ Not all pairs have been tested, please report any bugs that you find.
 
 ![](https://gunthygui.com/img/examples/0.96/add_new_pairs.jpg)
 
-## Restart PM2
+## PM2
 
 This might not be required, but if you run into problems starting the gunbot (not the GUI), restart PM2 once by using the commands below (**be aware**: this will stop any bots managed by PM2).
 
     pm2 kill
     pm2 ping
 
+If you don't see any logs after the gunbot has seemingly started correctly, you might need to downgrade your PM2 version to 2.5.0. You can check the current version number of PM2 using this command:
+
+    pm2 -V
+
+If you are indeed on a later version, please downgrade using commands below.
+
+    npm uninstall pm2 -g
+    npm install@2.5.0 -g
+    pm2 ping
+
 ## Known issues
 
 At the time of writing, the reporting of gunbot buy/sell targets and errors is broken. This is due to the fact that the log output from the gunbot has changed. This will be fixed as soon as possible.
+
+If you open the GUI for the first time and you get a blank screen, this means something went wrong reading your bots from the gunbot configuration file. In order to fix this, please delete the "gui-bots.json" file and empty the "pairs" setting in your gunbot configuration like so:
+
+    {
+        "pairs": { },
+        "exchanges": {
+        ....
+
+After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI. I need to find out what is causing the issue exactly, then it will be fixed.
