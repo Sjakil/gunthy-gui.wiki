@@ -31,16 +31,16 @@ Not all pairs have been tested, please report any bugs that you find.
 
 ## PM2
 
-This might not be required, but if you run into problems starting the gunbot (not the GUI), restart PM2 once by using the commands below (**be aware**: this will stop any bots managed by PM2).
+As of version 0.96, PM2 is no longer required to use the GUI. The GUI can now spawn a PM2 instance on it's own. It uses version 2.5.0 of PM2 internally, any later version breaks support for reading log output of the gunbot. If you want to install PM2 on your system anyway, for example to monitor processes, this is fine. But please make sure you install version 2.5.0 of PM2. Also, to be sure, please reset PM2 one time by using the commands below (**be aware**: this will stop any bots managed by PM2).
 
     pm2 kill
     pm2 ping
 
-If you don't see any logs after the gunbot has seemingly started correctly, you might need to downgrade your PM2 version to 2.5.0. You can check the current version number of PM2 using this command:
+You can check the current version number of PM2 using this command:
 
     pm2 -V
 
-If you are indeed on a later version, please downgrade using commands below.
+If you are on a later version then 2.5.0, please downgrade using commands below.
 
     npm uninstall pm2 -g
     npm install@2.5.0 -g
@@ -57,4 +57,4 @@ If you open the GUI for the first time and you get a blank screen, this means so
         "exchanges": {
         ....
 
-After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI. I need to find out what is causing the issue exactly, then it will be fixed.
+After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI. (his issues should be resolved now)
