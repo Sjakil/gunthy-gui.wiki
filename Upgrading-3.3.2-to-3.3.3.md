@@ -58,4 +58,4 @@ If you open the GUI for the first time and you get a blank screen, this means so
         ....
 
 After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI.
-(this issues should be resolved now)
+(this issue should be resolved now)
