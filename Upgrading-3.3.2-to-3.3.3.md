@@ -23,7 +23,7 @@ Value types:
 
 ## Adding new pairs
 
-Another thing that has changed since gunbot version 3.3.3 is the way it handles pair names. It now uses the orignal pair name used by the exchanges. The GUI allows you to add any of them in a simple way. Use the filter to look for specific pairs (comma seperation supported).
+Another thing that has changed since gunbot version 3.3.3 is the way it handles pair names. It now uses the orignal pair name used by the exchanges. The GUI allows you to add any of them in a simple way. Use the filter to look for specific pairs (comma separation supported).
 
 Not all pairs have been tested, please report any bugs that you find.
 
