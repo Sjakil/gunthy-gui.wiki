@@ -15,6 +15,7 @@
 - Revisit the page in your browser and refresh
    - If you've enabled SSL, make sure to switch from HTTP to HTTPS
 - The GUI should now present the initial configuration window
+   - Please use a completely new API key for the GUI in order to avoid issues (like 422 errors)
 - Complete it and then save it, restart the GUI again
 
 ## 2) Install PM2 (required / optional)
