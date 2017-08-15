@@ -44,7 +44,7 @@ If you are on a later version than 2.5.0, please downgrade using commands below 
 
     pm2 kill
     npm uninstall pm2 -g
-    npm install@2.5.0 -g
+    npm install pm2@2.5.0 -g
     pm2 ping
 
 ## Known issues
