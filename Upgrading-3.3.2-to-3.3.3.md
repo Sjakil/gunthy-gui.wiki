@@ -40,8 +40,9 @@ You can check the current version number of PM2 using this command:
 
     pm2 -V
 
-If you are on a later version than 2.5.0, please downgrade using commands below.
+If you are on a later version than 2.5.0, please downgrade using commands below  (**be aware**: this will stop any bots managed by PM2).
 
+    pm2 kill
     npm uninstall pm2 -g
     npm install@2.5.0 -g
     pm2 ping
