@@ -4,6 +4,7 @@
 - Unzip the archive directly into your Gunbot folder
   - The GUI and Gunbot need to share the same folder in order to work
 - Start the GUI executable, and follow any instructions
+  - Run it from a console / terminal window
 - If no errors were encountered, the GUI should start a web server
 - Copy the web server address given by the GUI and visit it
    - If possible, the GUI will open a browser window
