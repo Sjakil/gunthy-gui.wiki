@@ -1,5 +1,5 @@
 ## 1) What are API keys and how to use them? (optional)
-If you are familiar with API keys and how to use them, you can skip this part. Otherwise, it is highly recommend you read this first: [API keys](https://github.com/Sjakil/gunthy-gui/wiki/API-Keys).
+If you are familiar with API keys and how to use them, you can skip this part (although it might be good to read it). Otherwise, it is highly recommend you read this first: [API keys](https://github.com/Sjakil/gunthy-gui/wiki/API-Keys).
 
 ## 2) Install and configure GUI (required)
 
