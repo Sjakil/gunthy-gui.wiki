@@ -1,4 +1,7 @@
-## 1) Install and configure GUI (required)
+## 1) What are API keys and how to use them? (optional)
+If you are familiar with API keys and how to use them, you can skip this part. Otherwise, it is highly recommend you read this first: [API keys](https://github.com/Sjakil/gunthy-gui/wiki/API-Keys).
+
+## 2) Install and configure GUI (required)
 
 - Download the latest version from [releases](https://github.com/Sjakil/gunthy-gui/releases)
 - Unzip the archive directly into your Gunbot folder
@@ -17,9 +20,10 @@
    - If you've enabled SSL, make sure to switch from HTTP to HTTPS
 - The GUI should now present the initial configuration window
    - Please use a completely new API key for the GUI in order to avoid issues (like 422 errors)
+   - If you are unsure how to set up your API keys, check out this wiki page: [API keys](https://github.com/Sjakil/gunthy-gui/wiki/API-Keys)
 - Complete it and then save it, restart the GUI again
 
-## 2) Install PM2 (required / optional)
+## 3) Install PM2 (required / optional)
 
 _As of version 0.96, the GUI no longer requires [PM2](http://pm2.keymetrics.io/) to be installed on your system. You can still install it if you want to of course. If you do, please install [PM2](http://pm2.keymetrics.io/) version 2.5.0 using the commands below._
 
@@ -37,6 +41,6 @@ Please make sure you use version 2.5.0, later versions break support for reading
 pm2 ping
 ~~~~
 
-## 3) Keeping GUI alive (optional)
+## 4) Keeping GUI alive (optional)
 
 If you're looking for a way to keep the GUI running without having an open console or aplication window, use the instructions on the "[Keeping GUI alive](https://github.com/Sjakil/gunthy-gui/wiki/Keeping-GUI-alive)" wiki entry page.
