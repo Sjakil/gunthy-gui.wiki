@@ -67,6 +67,10 @@ The gunbot configuration file you need to modify depends on the version of your 
 ### GUI configration
 When you start the GUI for the first time, the initial configuration wizard will appear. You need to enter your GUI API key and secret there. After saving the configuration, the file "gui-config.json" will contain the code below. You can change it using the GUI or by hand at any time, but please restart the GUI after doing so.
 
+#### Initial configuration wizard
+![Configuration](https://gunthygui.com/img/examples/configuration.png)
+
+#### Editing "gui-config.json"
 ```
 	"apiKeys": {
 		"ui": {
