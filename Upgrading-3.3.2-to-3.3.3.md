@@ -46,17 +46,3 @@ If you are on a later version than 2.5.0, please downgrade using commands below 
     npm uninstall pm2 -g
     npm install pm2@2.5.0 -g
     pm2 ping
-
-## Known issues
-
-At the time of writing, the reporting of gunbot buy/sell targets and errors is broken. This is due to the fact that the log output from the gunbot has changed. This will be fixed as soon as possible.
-
-If you open the GUI for the first time and you get a blank screen, this means something went wrong reading your bots from the gunbot configuration file. In order to fix this, please delete the "gui-bots.json" file and empty the "pairs" setting in your gunbot configuration like so:
-
-    {
-        "pairs": { },
-        "exchanges": {
-        ....
-
-After that, refresh your GUI page. You should be presented with a screen to add pairs to the GUI.
-(this issue should be resolved now)
