@@ -22,7 +22,14 @@ pm2 list
 ```
 ![](https://gunthygui.com/img/wiki/pm2-example.png)
 
+### Version 0.96 and higher
 
+If you use GUI version 0.96 or higher, it is very probable that the GUI will not work correctly if it uses a daemon spawned by itself. Please make sure that you reset the PM2 daemon at least once before starting the GUI using PM2. You can use the commands below (this will also stop any running processes, including bots, managed by PM2).
+
+```
+pm2 kill
+pm2 ping
+```
 
 ### PM2 help
 
