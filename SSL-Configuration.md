@@ -83,6 +83,9 @@ You can use [Homebrew](https://brew.sh/) on MacOS to install OpenSSL. Open a ter
 ```
 brew install openssl
 ```
+
+Restart your GUI, the "Generate" button should now work.
+
 ### No certificate
 
 You can use this option if you don't want to do the initial SSL configuration setup (and hopefully do it later).
