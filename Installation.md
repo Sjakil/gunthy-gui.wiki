@@ -15,6 +15,7 @@ If you are familiar with API keys and how to use them, you can skip this part (a
   - If you want to use your own certificate, you can upload it here
   - Your next best choice is to use self signed certificates
   - Leaving SSL disabled poses risks, please be careful
+  - For more help check out the wiki page: [SSL Configuration](https://github.com/Sjakil/gunthy-gui/wiki/SSL-Configuration)
 - After saving the SSL configuration, the GUI now needs to be restarted
 - Revisit the page in your browser and refresh
    - If you've enabled SSL, make sure to switch from HTTP to HTTPS
