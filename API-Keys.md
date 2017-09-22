@@ -20,7 +20,7 @@ Let's say you want to use the gunbot and the GUI together on Bittrex, these woul
 
 1. Create two API keys (and secrets) in your exchange account
    - Remember to store your secrets somewhere safe
-2. Purchase a license for boths products
+2. Purchase a license for both products
    - The license for gunbot is sold by [@GuntharDeNiro](https://t.me/GuntharDeNiro)
    - The license for the GUI is sold by the telegram bot [@Gunthy_GUI_bot](https://t.me/Gunthy_GUI_bot)
 3. Register the appropriate key with both products
