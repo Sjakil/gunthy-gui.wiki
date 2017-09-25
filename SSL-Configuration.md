@@ -52,7 +52,7 @@ https://gunthygui.com/openssl.cfg
 
 **Step 3)** Add system environment variables
 
-The GUI needs needs to know where to locate OpenSSL. This can be specified using the environment variable **PATH**. In order to change this variable, please locate the configuration window shown in the screenshot below. You can access it by opening an explorer window, then right-clicking on "This PC" or "Computer" and finally, clicking "Properties".
+The GUI needs to know where to locate OpenSSL. This can be specified using the environment variable **PATH**. In order to change this variable, please locate the configuration window shown in the screenshot below. You can access it by opening an explorer window, then right-clicking on "This PC" or "Computer" and finally, clicking "Properties".
 
 Depending on your version of windows please pick one of the following two methods:
 
